@@ -1,1 +1,26 @@
+site_name: Projet P12 - Risque sismique Al Haouz
+site_description: Projet de gestion du risque sismique dans la région d'Al Haouz
+site_author: Projet P12
 
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Accueil: index.md
+  - Documentation:
+      - Contexte: 01_Documentation/contexte.md
+      - Objectifs: 01_Documentation/objectifs.md
+  - Sources de données: 02_Sources/README.md
+  - Scripts SQL:
+      - STG: 03_SQL/01_STG/README.md
+      - ODS: 03_SQL/02_ODS/README.md
+      - Vérifications: 03_SQL/03_Verification/README.md
+  - Captures: 04_Images_Captures/README.md
