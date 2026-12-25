@@ -1,1 +1,24 @@
+# Fichiers SQL Server
+*.mdf
+*.ldf
+*.bak
+*.trn
 
+# Fichiers temporaires
+*.tmp
+*.temp
+*.log
+
+# Fichiers système Windows
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Fichiers sensibles
+.env
+.env.*
+!.env.example
+
+# Sauvegardes
+*.zip
+*.rar
