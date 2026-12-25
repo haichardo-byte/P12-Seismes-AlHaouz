@@ -1,36 +1,53 @@
-# 🌍 Projet P12 — Risque sismique dans la région d'Al Haouz
+# Projet P12 – Gestion du risque sismique dans la région d'Al Haouz
 
 ## Présentation du projet
 
-Ce projet consiste à concevoir une solution de gestion et de centralisation des données liées aux risques sismiques et à la réponse d'urgence dans la région d'Al Haouz.
+Ce projet consiste à concevoir une base de données sous SQL Server pour centraliser, organiser et exploiter des données liées au risque sismique dans la région d'Al Haouz.
 
-L'objectif est de regrouper plusieurs sources de données afin de faciliter leur exploitation et d'aider à la prise de décision en situation d'urgence.
+Il s'appuie sur plusieurs sources de données : rapports de terrain, centres d'hébergement, événements sismiques, localités géographiques et données démographiques.
 
-## Navigation dans le projet
+## Objectifs
 
-### 1. Présentation
-- [Contexte et problématique](01_Documentation/contexte.md)
-- [Objectifs du projet](01_Documentation/objectifs.md)
+- Centraliser les différentes sources de données.
+- Mettre en place une couche de staging (STG).
+- Transformer et organiser les données dans une couche ODS.
+- Vérifier la qualité et la cohérence des données intégrées.
 
-### 2. Sources de données
-- Fichiers CSV
-- Fichier TXT (GeoNames)
-- Fichiers JSON (USGS et World Bank)
+## Navigation du projet
 
-### 3. Architecture et traitement des données
-- [Couche STG](03_SQL/01_STG/README.md)
-- [Couche ODS](03_SQL/02_ODS/README.md)
+| Partie | Description |
+|---|---|
+| [Contexte](01_Documentation/contexte.md) | Présentation du sujet et de la problématique |
+| [Objectifs](01_Documentation/objectifs.md) | Objectifs du projet |
+| [Sources de données](02_Sources/README.md) | Données originales et préparées |
+| [Couche STG](03_SQL/01_STG/README.md) | Réception des données sources |
+| [Couche ODS](03_SQL/02_ODS/README.md) | Transformation et organisation des données |
+| [Vérifications](03_SQL/03_Verification/README.md) | Contrôles et résultats |
 
-### 4. Vérifications et résultats
-- [Contrôles et résultats](03_SQL/03_Verification/README.md)
+## Architecture technique
 
-### 5. Documentation
-- Rapport du projet
-- Captures d'écran
-- Scripts SQL
+**Sources de données → STG → ODS → Data Warehouse (prévu)**
 
----
+Le projet couvre actuellement les couches STG et ODS. La couche Data Warehouse constitue une étape ultérieure.
 
-**État d'avancement :** couches STG et ODS réalisées.
+## Technologies utilisées
 
-**Technologie principale :** Microsoft SQL Server.
+- Microsoft SQL Server 2019
+- SQL
+- Fichiers CSV, TXT, JSON et GeoJSON
+- GitHub pour la gestion et la documentation du projet
+
+## État d'avancement
+
+- [x] Collecte des données sources
+- [x] Chargement de la couche STG
+- [x] Construction et chargement de la couche ODS
+- [x] Vérifications des données
+- [ ] Construction du Data Warehouse
+
+## Structure du dépôt
+
+- `01_Documentation/` : documentation générale
+- `02_Sources/` : données originales et préparées
+- `03_SQL/` : scripts SQL organisés par couche
+- `04_Images_Captures/` : captures et illustrations du projet
