@@ -1,52 +1,21 @@
 # Sources de données
 
-## Présentation
+Ce dossier regroupe les données utilisées dans le projet de gestion du risque sismique dans la région d'Al Haouz.
 
-Le projet utilise cinq sources de données différentes pour étudier les séismes et la situation des populations dans la région d'Al Haouz.
+## 1. Données originales
 
-Ces sources contiennent des informations géographiques, sismiques, démographiques et des informations collectées sur le terrain.
+Le dossier `01_Donnees_Originales` contient les fichiers récupérés depuis les sources initiales :
 
-## 1. Rapports de terrain
+- Rapports de terrain
+- Centres d'hébergement
+- GeoNames
+- USGS
+- World Bank
 
-- **Format :** CSV
-- **Nombre d'enregistrements :** 179
-- **Contenu :** douars, ménages, maisons détruites ou endommagées, état des routes, accessibilité et besoins prioritaires.
+## 2. Données préparées pour SQL Server
 
-Ces données permettent de connaître les dégâts et les besoins signalés sur le terrain.
+Le dossier `02_Donnees_Preparees_SQL` contient les fichiers copiés ou préparés dans `C:\SQLData`, utilisés pour alimenter les tables de staging (STG).
 
-## 2. Centres d'hébergement
+## Remarque
 
-- **Format :** CSV
-- **Nombre d'enregistrements :** 40
-- **Contenu :** nom du centre, commune, capacité, personnes hébergées et gestionnaire.
-
-Ces données permettent d'évaluer la situation des centres d'hébergement.
-
-## 3. USGS
-
-- **Format :** GeoJSON
-- **Nombre de séismes :** 331
-- **Contenu :** magnitude, coordonnées géographiques, date et autres informations sismiques.
-
-Cette source permet d'étudier les événements sismiques.
-
-## 4. GeoNames
-
-- **Format :** TXT
-- **Fichier :** `MA.txt`
-- **Nombre d'enregistrements bruts :** 153 872
-- **Contenu :** noms de lieux, coordonnées géographiques et informations administratives.
-
-Dans l'ODS, seules les localités correspondant aux lieux habités ont été conservées, soit 46 946 enregistrements.
-
-## 5. World Bank
-
-- **Format :** JSON
-- **Nombre d'observations :** 66
-- **Contenu :** données historiques sur la population rurale du Maroc.
-
-Cette source apporte un contexte démographique au projet.
-
-## Conclusion
-
-L'utilisation de ces cinq sources permet de regrouper plusieurs types d'informations complémentaires dans une même base de données.
+La séparation entre les données originales et les données utilisées pour les chargements SQL permet de conserver une trace du processus de préparation et d'intégration des données.
