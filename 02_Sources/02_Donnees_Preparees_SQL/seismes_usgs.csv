@@ -1,0 +1,332 @@
+﻿usgs_id,magnitude,lieu,date_seisme,latitude,longitude,profondeur,type_evenement,statut,tsunami,significance,fichier_source
+us6000thv7,4.7,"61 km SW of Midelt, Morocco",2026-08-03 20:14:45,32.2354,-5.1362,10,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+us6000sh1w,4.5,"69 km SSE of Fuengirola, Spain",2026-03-17 23:24:54,35.934,-4.4521,81.658,earthquake,reviewed,0,315,seismes_usgs_2000_2026.geojson
+us6000sgxu,4,"5 km ESE of Ouezzane, Morocco",2026-03-06 17:12:57,34.7774,-5.528,3.879,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us7000rnhe,4.4,"63 km E of Martil, Morocco",2026-01-08 17:32:06,35.7242,-4.5861,94.709,earthquake,reviewed,0,299,seismes_usgs_2000_2026.geojson
+us7000rq4y,4.1,"19 km N of Meknès, Morocco",2025-12-24 22:43:26,34.0687,-5.5488,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us6000rj86,4,"160 km SW of Sagres, Portugal",2025-10-05 06:38:36,35.9579,-10.1769,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us7000qtep,4.5,"43 km WSW of Oukaïmedene, Morocco",2025-09-03 03:25:59,31.0111,-8.2571,9.076,earthquake,reviewed,0,330,seismes_usgs_2000_2026.geojson
+us7000pcsb,5.1,"25 km N of Ouezzane, Morocco",2025-02-10 22:48:41,35.0177,-5.5251,29.521,earthquake,reviewed,0,639,seismes_usgs_2000_2026.geojson
+us7000npvs,4.5,"22 km SE of Aïn Leuh, Morocco",2024-10-15 09:01:40,33.1723,-5.142,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us6000npvz,4.1,"37 km NE of Al Hoceïma, Morocco",2024-08-13 22:51:37,35.4614,-3.6174,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us6000n16p,4.3,"49 km NE of Al Hoceïma, Morocco",2024-05-27 00:40:24,35.5311,-3.5066,10,earthquake,reviewed,0,285,seismes_usgs_2000_2026.geojson
+us6000mj5v,4.5,"41 km ENE of Al Hoceïma, Morocco",2024-03-15 20:17:46,35.4522,-3.5566,8.919,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us7000lxu3,4.2,"29 km SSE of Ouezzane, Morocco",2024-02-04 23:04:37,34.5606,-5.4315,8.37,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us6000m13n,4.3,"26 km N of Ifrane, Morocco",2024-01-02 07:37:51,31.9412,-6.4003,10,earthquake,reviewed,0,288,seismes_usgs_2000_2026.geojson
+us7000l7h7,4.2,"56 km WSW of Oukaïmedene, Morocco",2023-10-30 04:20:22,31.0791,-8.4399,10,earthquake,reviewed,0,277,seismes_usgs_2000_2026.geojson
+us6000lbw0,4,"59 km WSW of Oukaïmedene, Morocco",2023-09-30 08:04:21,30.9522,-8.4088,10,earthquake,reviewed,0,247,seismes_usgs_2000_2026.geojson
+us7000kvnm,4.6,"52 km WSW of Oukaïmedene, Morocco",2023-09-14 05:53:16,31.0181,-8.3703,8.722,earthquake,reviewed,0,345,seismes_usgs_2000_2026.geojson
+us6000ldaf,4.2,"62 km NE of Taroudant, Morocco",2023-09-13 15:45:04,30.921,-8.4843,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us7000kv7s,4,"60 km WSW of Oukaïmedene, Morocco",2023-09-12 00:25:38,31.022,-8.4543,10,earthquake,reviewed,0,248,seismes_usgs_2000_2026.geojson
+us7000kus7,4.2,"57 km WSW of Oukaïmedene, Morocco",2023-09-10 08:00:01,31.0743,-8.4473,9.003,earthquake,reviewed,0,280,seismes_usgs_2000_2026.geojson
+us7000kufg,4.9,"50 km WSW of Oukaïmedene, Morocco",2023-09-08 22:30:44,31.0364,-8.3516,10,earthquake,reviewed,0,411,seismes_usgs_2000_2026.geojson
+us7000kufc,6.8,"Al Haouz, Morocco",2023-09-08 22:11:01,31.058,-8.3847,19,earthquake,reviewed,0,2690,seismes_usgs_2000_2026.geojson
+us6000k3jd,4.5,"13 km SW of Bni Bouayach, Morocco",2023-04-04 21:06:08,35.0303,-3.9547,15.028,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us6000jqbh,4.4,"9 km S of Bni Bouayach, Morocco",2023-02-12 08:36:45,35.0177,-3.8262,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us6000jqbf,4.1,"7 km SSW of Bni Bouayach, Morocco",2023-02-12 06:59:30,35.0455,-3.8846,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us7000j2t5,4.4,"12 km S of Bni Bouayach, Morocco",2023-01-07 13:28:57,34.9885,-3.8382,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us7000j2ru,4.9,Morocco,2023-01-07 08:12:28,34.995,-3.9009,10,earthquake,reviewed,0,374,seismes_usgs_2000_2026.geojson
+us6000j8wr,4.1,"9 km SSW of Dakhla, Morocco",2022-12-12 04:51:43,30.3325,-9.5904,10,earthquake,reviewed,0,263,seismes_usgs_2000_2026.geojson
+us6000j5r8,4.4,"52 km NE of Al Hoceïma, Morocco",2022-11-30 11:07:01,35.5367,-3.4806,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us7000iqvl,4.3,"37 km NE of Al Hoceïma, Morocco",2022-11-18 23:32:42,35.4546,-3.6108,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us7000iml9,4.3,"42 km NE of Al Hoceïma, Morocco",2022-11-04 22:26:50,35.4758,-3.5546,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us6000ivhg,4.3,"13 km NW of Tirhanimîne, Morocco",2022-10-21 12:45:58,35.3062,-4.0765,10,earthquake,reviewed,0,285,seismes_usgs_2000_2026.geojson
+us6000iv98,4.5,"47 km ENE of Al Hoceïma, Morocco",2022-10-16 07:32:16,35.4713,-3.4838,15.504,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us6000iqqa,4.9,"24 km NE of Imzouren, Morocco",2022-10-04 15:39:29,35.2919,-3.6514,10,earthquake,reviewed,0,369,seismes_usgs_2000_2026.geojson
+us6000iqq9,4,"54 km NE of Al Hoceïma, Morocco",2022-10-04 15:37:19,35.5593,-3.4635,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us7000ia5u,4.6,Strait of Gibraltar,2022-09-15 21:05:51,35.4973,-3.6194,10,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+us7000i422,4.3,Strait of Gibraltar,2022-08-23 17:46:05,35.4353,-3.4312,14.29,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us6000iav1,4.1,"124 km SSE of Sagres, Portugal",2022-08-14 20:20:45,35.9373,-8.5367,38.552,earthquake,reviewed,0,261,seismes_usgs_2000_2026.geojson
+us6000ic50,4.2,Strait of Gibraltar,2022-08-10 18:33:15,35.5502,-3.6409,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us6000i7uy,4,"34 km NE of Al Hoceïma, Morocco",2022-08-03 21:19:57,35.4414,-3.6393,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us7000hs39,4.1,"45 km NE of Al Hoceïma, Morocco",2022-07-20 14:11:42,35.4923,-3.5369,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us7000hggy,4,"36 km NE of Al Hoceïma, Morocco",2022-06-06 17:57:47,35.4506,-3.6166,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us7000hec0,4.5,"58 km NE of Al Hoceïma, Morocco",2022-06-02 12:55:15,35.6277,-3.4835,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us7000hee2,4.4,"29 km NE of Imzouren, Morocco",2022-05-29 20:15:25,35.3156,-3.5996,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us6000hmrr,4.1,"40 km ENE of Al Hoceïma, Morocco",2022-05-20 20:11:28,35.4408,-3.5561,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us6000hmld,5.5,Strait of Gibraltar,2022-05-20 12:35:49,35.5176,-3.4789,10,earthquake,reviewed,0,478,seismes_usgs_2000_2026.geojson
+us6000hfbw,4.2,"47 km ENE of Al Hoceïma, Morocco",2022-04-16 14:36:07,35.4589,-3.477,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us7000h1v0,4.3,"30 km NNE of Al Hoceïma, Morocco",2022-04-09 03:55:10,35.5087,-3.8224,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us7000h1t0,4.3,"37 km NE of Al Hoceïma, Morocco",2022-04-07 07:09:04,35.5086,-3.6711,11.69,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us7000gk24,4.2,"39 km NE of Al Hoceïma, Morocco",2022-02-08 15:18:00,35.5318,-3.6604,11.12,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us7000gei6,4.2,"Fes-Boulemane, Morocco",2022-01-24 07:11:38,33.2582,-4.2807,10,earthquake,reviewed,0,278,seismes_usgs_2000_2026.geojson
+us7000gax9,4.3,"19 km NE of Al Hoceïma, Morocco",2021-12-30 15:28:19,35.3652,-3.7794,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us6000geqa,4.8,"4 km WNW of Imzouren, Morocco",2021-12-23 01:54:26,35.1559,-3.896,10,earthquake,reviewed,0,360,seismes_usgs_2000_2026.geojson
+us7000fwhe,4,"34 km NE of Al Hoceïma, Morocco",2021-11-18 01:23:01,35.4969,-3.6974,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us7000fpgz,4.2,"44 km NE of Imzouren, Morocco",2021-10-23 19:54:01,35.3958,-3.4733,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us7000fdrm,4.2,"39 km NE of Al Hoceïma, Morocco",2021-09-18 00:11:18,35.4828,-3.6101,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us7000f9px,4,"31 km NE of Al Hoceïma, Morocco",2021-09-01 12:51:59,35.4448,-3.6889,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us7000f57a,5.3,"44 km NE of Al Hoceïma, Morocco",2021-08-28 11:20:49,35.4853,-3.5403,10,earthquake,reviewed,0,438,seismes_usgs_2000_2026.geojson
+us6000f8dp,4.4,"45 km NW of Melilla, Spain",2021-08-10 10:02:06,35.562,-3.3107,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us6000f337,4.3,"36 km NE of Al Hoceïma, Morocco",2021-08-07 04:19:15,35.4578,-3.6295,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us6000f3vc,4.4,"35 km NE of Al Hoceïma, Morocco",2021-08-02 14:06:10,35.4442,-3.6231,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us6000f3vb,4.5,"33 km N of Al Hoceïma, Morocco",2021-08-02 08:49:30,35.553,-3.9634,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us6000f0k4,4.3,"35 km NE of Al Hoceïma, Morocco",2021-07-30 09:13:03,35.4993,-3.6941,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us6000f0k0,4.6,"23 km NE of Imzouren, Morocco",2021-07-30 08:58:50,35.2794,-3.6453,10,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+us6000eud8,4.4,"34 km NE of Al Hoceïma, Morocco",2021-07-11 11:40:03,35.4397,-3.6282,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us6000eprm,4.4,"24 km NE of Al Hoceïma, Morocco",2021-06-22 14:54:33,35.3962,-3.7318,18.08,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us7000eebi,4.7,"42 km NE of Al Hoceïma, Morocco",2021-06-19 03:23:06,35.4995,-3.5835,10,earthquake,reviewed,0,341,seismes_usgs_2000_2026.geojson
+us6000effz,4.5,"36 km NNE of Al Hoceïma, Morocco",2021-05-23 06:42:16,35.5354,-3.7349,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us6000efg5,4.3,"35 km NE of Al Hoceïma, Morocco",2021-05-23 06:18:40,35.4548,-3.6342,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us6000ef2q,4.4,"30 km NE of Al Hoceïma, Morocco",2021-05-21 11:10:55,35.4151,-3.6628,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us7000e4pb,4.3,"22 km ENE of Al Hoceïma, Morocco",2021-05-14 06:54:59,35.3374,-3.7105,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us7000e457,4.6,"39 km NE of Al Hoceïma, Morocco",2021-05-11 16:52:02,35.4606,-3.5802,5.25,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+us7000dzcm,4.3,"35 km NE of Al Hoceïma, Morocco",2021-05-01 22:10:06,35.4452,-3.6289,10,earthquake,reviewed,0,286,seismes_usgs_2000_2026.geojson
+us6000e3uk,4.2,"59 km NW of Essaouira, Morocco",2021-04-23 02:59:21,31.8191,-10.2808,10,earthquake,reviewed,0,275,seismes_usgs_2000_2026.geojson
+us7000cqb9,4.5,"209 km S of Sagres, Portugal",2020-12-08 16:35:41,35.143,-9.2935,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us7000bl6b,4.3,"3 km SE of Tétouan, Morocco",2020-09-06 11:56:23,35.5541,-5.3362,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us6000b3z5,4.8,"20 km NNE of Al Hoceïma, Morocco",2020-07-25 12:13:00,35.4251,-3.8678,10,earthquake,reviewed,0,354,seismes_usgs_2000_2026.geojson
+us7000afmd,4.5,"34 km WSW of Taounate, Morocco",2020-07-01 06:06:44,34.3852,-4.9715,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us70007rha,4.3,"47 km E of Midelt, Morocco",2020-02-16 21:56:53,32.6752,-4.2435,10,earthquake,reviewed,0,289,seismes_usgs_2000_2026.geojson
+us700069bc,4.2,"46 km ESE of Midelt, Morocco",2019-11-17 14:39:07,32.5946,-4.2595,10,earthquake,reviewed,0,272,seismes_usgs_2000_2026.geojson
+us70006937,5,"46 km E of Midelt, Morocco",2019-11-17 08:39:09,32.6609,-4.2534,10,earthquake,reviewed,0,404,seismes_usgs_2000_2026.geojson
+us70005vin,4.5,"8 km W of El Amria, Algeria",2019-10-18 15:54:11,35.5205,-1.1122,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us600054m1,4,"266 km WNW of Oualidia, Morocco",2019-08-05 04:37:35,33.9511,-11.501,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us2000jiqq,4.3,"23 km WSW of Targuist, Morocco",2019-02-16 04:35:34,34.8752,-4.5637,59.4,earthquake,reviewed,0,285,seismes_usgs_2000_2026.geojson
+us1000ein5,4.3,"26 km SE of Midelt, Morocco",2018-06-04 22:11:43,32.5435,-4.5132,10,earthquake,reviewed,0,285,seismes_usgs_2000_2026.geojson
+us100098pt,4.8,"62 km NNW of Beni Saf, Algeria",2017-07-11 03:18:19,35.8088,-1.6856,10,earthquake,reviewed,0,358,seismes_usgs_2000_2026.geojson
+us1000984v,4.3,"70 km NW of El Amria, Algeria",2017-07-08 10:42:50,35.9107,-1.6313,10,earthquake,reviewed,0,285,seismes_usgs_2000_2026.geojson
+us100096tl,4.3,"97 km SSE of Guercif, Morocco",2017-07-05 03:27:09,33.4516,-2.8606,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us20008lc6,4.4,"28 km SW of Agadir, Morocco",2017-02-20 07:44:10,30.2546,-9.8262,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us20005lf1,4.6,"240 km WNW of Oualidia, Morocco",2016-04-24 15:54:00,33.5258,-11.4314,13.51,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+us20005iet,4.3,"32 km NNE of Al Hoceïma, Morocco",2016-04-08 07:10:08,35.5244,-3.7976,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us20005hgt,4.2,Strait of Gibraltar,2016-04-05 17:39:02,35.7225,-3.7432,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us20005gdu,4.2,"28 km NNE of Al Hoceïma, Morocco",2016-04-02 14:48:04,35.4893,-3.8335,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us20005asz,4.2,"57 km NE of Al Hoceïma, Morocco",2016-03-16 23:10:45,35.6679,-3.5522,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us20005asy,4.1,"55 km NNE of Al Hoceïma, Morocco",2016-03-16 19:43:08,35.7179,-3.701,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us20005a6s,4.7,Strait of Gibraltar,2016-03-16 16:27:34,35.2459,-3.7026,10,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+us10004xp4,5.2,"55 km NNE of Al Hoceïma, Morocco",2016-03-15 04:40:39,35.6879,-3.634,10,earthquake,reviewed,0,422,seismes_usgs_2000_2026.geojson
+us20005afn,4.2,"33 km NE of Al Hoceïma, Morocco",2016-03-13 20:54:00,35.4791,-3.6897,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us10004x0y,4.9,"55 km NE of Al Hoceïma, Morocco",2016-03-12 15:17:12,35.6643,-3.5879,10,earthquake,reviewed,0,371,seismes_usgs_2000_2026.geojson
+us10004x0u,4.8,"52 km NE of Al Hoceïma, Morocco",2016-03-12 15:04:05,35.6221,-3.5757,10,earthquake,reviewed,0,355,seismes_usgs_2000_2026.geojson
+us200059zf,4.3,"68 km N of Al Hoceïma, Morocco",2016-03-11 09:40:21,35.854,-3.7957,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us20005a01,4.6,"53 km NNE of Al Hoceïma, Morocco",2016-03-11 04:19:47,35.6577,-3.6245,10,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+us10004wp4,5,"58 km NNE of Al Hoceïma, Morocco",2016-03-11 04:16:47,35.6992,-3.5952,10,earthquake,reviewed,0,387,seismes_usgs_2000_2026.geojson
+us10004xth,4.2,"56 km NNE of Al Hoceïma, Morocco",2016-03-10 23:04:19,35.7077,-3.6625,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us10004wer,4.8,"57 km NE of Al Hoceïma, Morocco",2016-03-09 23:46:07,35.6773,-3.5733,10,earthquake,reviewed,0,355,seismes_usgs_2000_2026.geojson
+us10004ubk,5,"29 km NNE of Al Hoceïma, Morocco",2016-03-03 11:36:26,35.4857,-3.7849,10,earthquake,reviewed,0,385,seismes_usgs_2000_2026.geojson
+us10004ud0,4.3,"48 km NE of Al Hoceïma, Morocco",2016-02-28 11:03:17,35.5718,-3.5728,11.72,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us10004rzc,4.7,"59 km NE of Al Hoceïma, Morocco",2016-02-23 10:12:32,35.6949,-3.5641,10,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+us10004ryd,4.8,"55 km NNE of Al Hoceïma, Morocco",2016-02-23 08:46:01,35.6866,-3.6285,10,earthquake,reviewed,0,354,seismes_usgs_2000_2026.geojson
+us10004rmk,4.6,"65 km NE of Al Hoceïma, Morocco",2016-02-22 04:14:30,35.7366,-3.5222,10,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+us10004rmh,5.1,"66 km NE of Al Hoceïma, Morocco",2016-02-22 03:46:02,35.7375,-3.5108,10,earthquake,reviewed,0,405,seismes_usgs_2000_2026.geojson
+us20004ypx,4.2,"13 km NNE of Al Hoceïma, Morocco",2016-02-08 11:21:43,35.3652,-3.8782,8.47,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us20004z1n,4.3,"40 km N of Al Hoceïma, Morocco",2016-02-05 09:04:41,35.6181,-3.8796,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us20004z1m,4.4,"40 km NNE of Al Hoceïma, Morocco",2016-02-05 09:02:59,35.5909,-3.7731,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us20004y5r,4,"43 km NNE of Al Hoceïma, Morocco",2016-02-03 21:27:49,35.6091,-3.7462,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+us20004weu,4.2,"23 km NNE of Al Hoceïma, Morocco",2016-02-01 23:50:48,35.4566,-3.8528,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us20004wtz,4.1,"22 km NNE of Al Hoceïma, Morocco",2016-01-29 01:16:20,35.4263,-3.8032,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us20004vbu,4.5,"24 km NNE of Al Hoceïma, Morocco",2016-01-28 19:48:51,35.452,-3.821,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us20004wc1,4.3,"38 km NNE of Al Hoceïma, Morocco",2016-01-27 21:57:49,35.5796,-3.7851,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+us20004uze,4.9,"57 km NE of Al Hoceïma, Morocco",2016-01-27 06:32:07,35.6728,-3.568,10,earthquake,reviewed,0,372,seismes_usgs_2000_2026.geojson
+us20004ult,4.5,"37 km NE of Al Hoceïma, Morocco",2016-01-26 04:35:59,35.5265,-3.6992,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+us20004vkl,4.1,"26 km N of Al Hoceïma, Morocco",2016-01-26 01:16:45,35.4901,-3.9411,1.2,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us10004h4a,4.1,"40 km NNE of Al Hoceïma, Morocco",2016-01-25 18:17:33,35.5913,-3.7694,10,earthquake,reviewed,0,262,seismes_usgs_2000_2026.geojson
+us10004h36,4.3,"34 km NNE of Al Hoceïma, Morocco",2016-01-25 16:02:43,35.5363,-3.7839,10,earthquake,reviewed,0,286,seismes_usgs_2000_2026.geojson
+us10004h2m,4.9,"62 km NNE of Al Hoceïma, Morocco",2016-01-25 14:52:42,35.739,-3.5856,10,earthquake,reviewed,0,370,seismes_usgs_2000_2026.geojson
+us20004vk3,4.4,"31 km NNE of Al Hoceïma, Morocco",2016-01-25 11:29:23,35.4901,-3.7475,21.43,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+us10004h0q,4.7,"40 km NE of Al Hoceïma, Morocco",2016-01-25 08:25:06,35.5453,-3.6703,10,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+us20004vjq,4.1,"54 km NNE of Al Hoceïma, Morocco",2016-01-25 08:15:29,35.6955,-3.6741,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+us20004vjn,4.2,"28 km NNE of Al Hoceïma, Morocco",2016-01-25 07:55:15,35.4917,-3.8394,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us10004gzj,5.2,"28 km N of Al Hoceïma, Morocco",2016-01-25 06:10:41,35.5051,-3.8783,10,earthquake,reviewed,0,417,seismes_usgs_2000_2026.geojson
+us10004gzd,5.1,"29 km NNE of Al Hoceïma, Morocco",2016-01-25 05:54:05,35.4764,-3.7734,10,earthquake,reviewed,0,400,seismes_usgs_2000_2026.geojson
+us10004gz8,4.2,"29 km NNE of Al Hoceïma, Morocco",2016-01-25 05:37:11,35.4992,-3.8211,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us10004gyu,4.7,"50 km NNE of Al Hoceïma, Morocco",2016-01-25 05:03:46,35.6749,-3.7449,10,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+us10004gyj,5.3,"51 km NNE of Al Hoceïma, Morocco",2016-01-25 04:34:19,35.6805,-3.723,10,earthquake,reviewed,0,433,seismes_usgs_2000_2026.geojson
+us10004gz3,5,"39 km NNE of Al Hoceïma, Morocco",2016-01-25 04:30:55,35.5953,-3.8166,10,earthquake,reviewed,0,385,seismes_usgs_2000_2026.geojson
+us10004gy9,6.3,"49 km NNE of Al Hoceïma, Morocco",2016-01-25 04:22:02,35.6493,-3.6818,12,earthquake,reviewed,0,687,seismes_usgs_2000_2026.geojson
+us10004g3i,5.1,"48 km NNE of Al Hoceïma, Morocco",2016-01-21 13:47:19,35.6247,-3.6499,10,earthquake,reviewed,0,406,seismes_usgs_2000_2026.geojson
+usc000tvft,4.3,"8 km SW of Zaïo, Morocco",2015-03-06 04:01:49,34.896,-2.8022,5,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usc000tk89,4.1,"13 km SSW of Agadir, Morocco",2015-01-29 04:29:07,30.2995,-9.6366,16.12,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usc000stkj,4.6,"Madeira Islands, Portugal region",2014-11-03 03:39:39,34.8594,-11.399,19.99,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usc000stit,4.1,"72 km NW of Al Hoceïma, Morocco",2014-11-02 18:32:06,35.7398,-4.4709,111.35,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usb000spg9,4.4,"10 km W of Targuist, Morocco",2014-10-09 20:21:12,34.9249,-4.4305,18.67,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usc000s8jy,4.8,"65 km N of Taroudant, Morocco",2014-08-31 20:14:07,31.0564,-8.7735,10,earthquake,reviewed,0,354,seismes_usgs_2000_2026.geojson
+usb000ryxq,4.1,"4 km ESE of Al Aaroui, Morocco",2014-07-31 17:14:23,34.999,-2.9655,7.5,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usc000ra1b,4.4,"83 km NNE of Al Hoceïma, Morocco",2014-06-02 07:02:09,35.929,-3.545,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usb000qm9g,4.2,"18 km NE of Ifrane, Morocco",2014-05-14 13:51:49,33.6607,-4.9973,17.89,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usb000qimc,4,"10 km ESE of Beni Mellal, Morocco",2014-05-12 03:53:19,32.2895,-6.2519,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usb000q68c,4.2,"239 km NW of El Jadid, Morocco",2014-05-01 07:46:26,34.9512,-10.1239,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usb000pl10,4.2,"17 km N of Ifrane, Morocco",2014-04-15 07:56:47,33.6872,-5.1015,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usc000nnp4,4.2,"15 km SW of Tmourghout, Morocco",2014-03-14 21:50:56,33.8008,-4.1299,18.26,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usc000n7mb,4.6,"16 km NNE of Fès al Bali, Morocco",2014-03-11 12:27:05,34.2111,-4.9098,10.04,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usc000llcq,4.8,"85 km WNW of Larache, Morocco",2013-12-16 07:06:20,35.4835,-7.0328,34.84,earthquake,reviewed,0,356,seismes_usgs_2000_2026.geojson
+usb000kj73,4.4,"203 km SSW of Sagres, Portugal",2013-10-23 13:57:28,35.2107,-9.4056,44.37,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usb000iydg,4.2,"21 km W of Tirhanimîne, Morocco",2013-08-08 07:05:25,35.245,-4.1921,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+us2013qwds,4.5,"56 km ESE of Zawyat ech Cheïkh, Morocco",2013-05-31 08:46:26,32.417,-5.379,10.4,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000k0g8,4.1,"24 km W of Oujda-Angad, Morocco",2013-04-29 19:27:25,34.703,-2.173,8.1,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usb000g6u3,4.3,"19 km ESE of Azrou, Morocco",2013-04-14 21:43:15,33.358,-5.037,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000jf1z,4.2,"26 km NE of Sidi Qacem, Morocco",2012-02-18 00:28:25,34.413,-5.534,10,earthquake,reviewed,0,291,seismes_usgs_2000_2026.geojson
+usp000j1f6,4.6,"Madeira Islands, Portugal region",2011-05-11 23:23:34,33.575,-12.445,14.8,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp000hup0,4.2,"61 km NW of Tirhanimîne, Morocco",2011-02-18 01:10:06,35.557,-4.5,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000hugr,4.5,"53 km NE of Ifrane, Morocco",2011-02-14 06:02:55,32.011,-5.912,7.9,earthquake,reviewed,0,314,seismes_usgs_2000_2026.geojson
+usp000hp9a,4,"Madeira Islands, Portugal region",2010-11-08 06:55:43,34.919,-11.862,30,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000hhm4,4.6,"47 km SSE of Zawyat ech Cheïkh, Morocco",2010-08-05 18:54:15,32.257,-5.698,10,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp000hgkc,4.3,"179 km SW of Sagres, Portugal",2010-07-23 12:45:11,35.926,-10.428,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000hbrw,4.8,"10 km NW of Larache, Morocco",2010-04-22 01:23:55,35.269,-6.226,10,earthquake,reviewed,0,365,seismes_usgs_2000_2026.geojson
+usp000hbcs,4.1,"10 km SSE of Ouezzane, Morocco",2010-04-14 15:21:15,34.714,-5.527,15.6,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000h7am,4.2,"16 km NNE of Ouezzane, Morocco",2010-02-14 22:14:33,34.936,-5.504,27.1,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000h6ez,4.5,"6 km N of Ouezzane, Morocco",2010-01-21 16:57:04,34.857,-5.568,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000h0k2,4.2,"113 km S of Faro, Portugal",2009-08-18 06:55:58,35.993,-7.937,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000gyyz,4.5,"41 km NE of Ifrane, Morocco",2009-07-06 00:00:28,31.997,-6.078,16.6,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000gug5,4.2,"42 km ESE of Essaouira, Morocco",2009-02-28 20:04:28,31.351,-9.368,16.7,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000ggqm,4,"89 km WNW of Larache, Morocco",2008-09-09 13:36:38,35.528,-7.052,26.4,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000g60u,4,"207 km SW of Sagres, Portugal",2008-05-10 16:33:04,35.914,-10.82,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000fy8g,4,"71 km SE of Bouarfa, Morocco",2008-02-05 19:16:18,32.142,-1.356,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000fup3,4.1,"16 km SE of Beni Mellal, Morocco",2007-12-18 06:11:58,32.213,-6.251,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000ft49,4.2,"154 km SW of Sagres, Portugal",2007-11-23 04:28:58,35.967,-10.081,11.4,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000fmqa,4.8,"62 km NE of Al Hoceïma, Morocco",2007-09-08 16:41:30,35.68,-3.492,10.7,earthquake,reviewed,0,360,seismes_usgs_2000_2026.geojson
+usp000fkqv,4,"55 km SSE of Zawyat ech Cheïkh, Morocco",2007-08-26 12:20:31,32.179,-5.701,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000fjec,4.7,"15 km SSE of Aïn Leuh, Morocco",2007-08-11 20:46:00,33.173,-5.251,10,earthquake,reviewed,0,348,seismes_usgs_2000_2026.geojson
+usp000fhpe,4,"66 km E of Essaouira, Morocco",2007-08-02 09:04:15,31.479,-9.066,33.9,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000fey3,4,"119 km WNW of Bouarfa, Morocco",2007-06-27 03:11:58,32.882,-3.163,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000femr,4.4,"4 km NNE of Sidi Qacem, Morocco",2007-06-23 11:05:42,34.262,-5.688,5.6,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000fc7w,4,"12 km NNW of Larache, Morocco",2007-05-18 13:05:41,35.291,-6.219,73.9,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000f8gq,4.4,"260 km WSW of Sagres, Portugal",2007-04-03 16:33:08,35.864,-11.474,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000f66a,4,"291 km SW of Sagres, Portugal",2007-03-06 07:50:47,35.313,-11.414,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000f4qu,6,"181 km SW of Sagres, Portugal",2007-02-12 10:35:22,35.804,-10.312,20,earthquake,reviewed,0,1044,seismes_usgs_2000_2026.geojson
+usp000f456,4.1,"10 km SW of Tirhanimîne, Morocco",2007-02-02 15:20:36,35.158,-4.023,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000f3xg,4.1,"112 km E of Midelt, Morocco",2007-01-30 04:38:42,32.638,-3.549,10,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000f3vc,4.4,"9 km NNE of Agadir, Morocco",2007-01-29 04:51:08,30.5,-9.578,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000f2wj,4,"104 km NE of Errachidia, Morocco",2007-01-17 23:00:13,32.565,-3.612,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000ezm6,4.3,"6 km N of Khemisset, Morocco",2006-12-06 00:06:14,33.878,-6.076,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000eyf1,4.4,"82 km E of Midelt, Morocco",2006-11-21 10:51:16,32.568,-3.878,58.4,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000evw5,4.1,"19 km NNE of Ifrane, Morocco",2006-10-23 23:44:40,31.86,-6.267,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000evkv,4.5,"191 km NW of El Jadid, Morocco",2006-10-20 12:25:47,34.605,-9.802,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000eqn4,4.4,"188 km SSW of Sagres, Portugal",2006-08-10 09:16:07,35.506,-9.91,69.9,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000enpw,4,"38 km E of Ifrane, Morocco",2006-07-15 23:49:09,31.69,-5.943,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000en2v,4.3,"202 km SSW of Sagres, Portugal",2006-07-07 13:12:57,35.299,-9.724,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000ekwg,4.7,"195 km SW of Sagres, Portugal",2006-06-21 00:51:14,35.926,-10.669,10,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+usp000ek7z,4.5,"26 km SE of Khenifra, Morocco",2006-06-12 19:08:44,32.738,-5.501,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000efgt,4.2,"18 km WSW of Bni Bouayach, Morocco",2006-04-25 17:34:37,35.048,-4.031,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000ebfv,4.4,"15 km ENE of Beni Mellal, Morocco",2006-03-05 14:25:17,32.389,-6.197,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000e959,4.5,"15 km WSW of Bni Bouayach, Morocco",2006-01-30 18:16:57,35.071,-4.003,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000e94p,4.2,"17 km SW of Tirhanimîne, Morocco",2006-01-30 07:58:13,35.124,-4.089,1.7,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000e8ap,4,"2 km WSW of Fès, Morocco",2006-01-16 12:19:54,34.021,-5.029,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000e4t5,4.2,"66 km NNE of Taroudant, Morocco",2005-11-24 03:57:11,31.009,-8.566,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000e4sj,4.1,"24 km SW of Meknès, Morocco",2005-11-23 20:31:17,33.716,-5.712,4,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000e4at,4,"11 km S of Targuist, Morocco",2005-11-16 14:17:40,34.837,-4.318,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000e2gd,4.2,"31 km WNW of Taounate, Morocco",2005-10-22 02:50:51,34.596,-4.977,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000ducd,4.3,"68 km NE of Al Hoceïma, Morocco",2005-07-02 12:58:07,35.758,-3.497,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000dt3v,4.5,"190 km NNW of Casablanca, Morocco",2005-06-15 10:20:01,35.132,-8.531,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000drmw,4,"10 km ENE of Souq Larb’a al Gharb, Morocco",2005-05-26 22:19:42,34.721,-5.897,17.5,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000dr8y,4.4,"8 km W of El Malah, Algeria",2005-05-21 04:09:50,35.379,-1.181,19,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000djxd,4.1,"9 km SSE of Al Aaroui, Morocco",2005-03-24 00:40:19,34.931,-2.99,2.6,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000djts,4.2,"12 km SSE of Al Aaroui, Morocco",2005-03-22 16:14:28,34.903,-2.96,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000djt0,4.1,"9 km SSE of Al Aaroui, Morocco",2005-03-22 09:03:13,34.929,-2.978,3.5,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000djsx,4.3,"15 km NW of Taza, Morocco",2005-03-22 08:46:15,34.319,-4.112,19,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000dgdq,4.3,"2 km SSE of Al Aaroui, Morocco",2005-02-18 04:50:27,34.986,-3,4.4,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000dd5c,4.1,"18 km SSE of Al Aaroui, Morocco",2005-01-12 09:54:26,34.854,-2.947,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000dcgt,4,"41 km E of Ceuta, Spain",2005-01-04 00:50:51,35.895,-4.864,36.1,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000dc3n,4.4,"6 km W of Al Aaroui, Morocco",2004-12-29 05:33:54,35,-3.08,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000dahd,4,"13 km S of Al Aaroui, Morocco",2004-12-12 09:07:18,34.887,-3.018,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000dabu,4.3,"7 km SW of Al Aaroui, Morocco",2004-12-09 07:46:02,34.968,-3.077,1.8,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000da25,4.3,"9 km SSW of Al Aaroui, Morocco",2004-12-05 03:20:39,34.932,-3.042,10,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000da0d,4.6,"5 km S of Al Aaroui, Morocco",2004-12-04 15:42:09,34.959,-3.007,0,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp000da08,4.3,"8 km W of Al Aaroui, Morocco",2004-12-04 15:04:30,35.002,-3.104,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000d9zx,4.3,"10 km SSE of Al Aaroui, Morocco",2004-12-04 13:16:28,34.925,-2.969,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000d9zg,4,"5 km SW of Al Aaroui, Morocco",2004-12-04 12:09:35,34.972,-3.053,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000d9yv,5.1,"12 km WNW of Al Aaroui, Morocco",2004-12-04 10:30:00,35.036,-3.145,10,earthquake,reviewed,0,400,seismes_usgs_2000_2026.geojson
+usp000d9wu,4.4,"8 km S of Al Aaroui, Morocco",2004-12-03 10:14:35,34.934,-3.022,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000d9wh,4,"5 km SW of Al Aaroui, Morocco",2004-12-03 07:33:02,34.977,-3.048,0.3,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000d9uc,4.1,"5 km SSE of Al Aaroui, Morocco",2004-12-02 18:21:36,34.961,-2.986,5.7,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000d9u6,4.9,"2 km NW of Al Aaroui, Morocco",2004-12-02 17:50:45,35.028,-3.033,13.5,earthquake,reviewed,0,369,seismes_usgs_2000_2026.geojson
+usp000d977,4.2,"25 km WNW of Targuist, Morocco",2004-11-26 02:40:04,35.002,-4.585,33.1,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000d92y,4,"16 km SE of Ksar El Kebir, Morocco",2004-11-24 05:16:00,34.9,-5.767,19,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000d64e,4.5,"18 km SW of Tirhanimîne, Morocco",2004-10-10 08:13:59,35.11,-4.094,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000d64d,4.5,"287 km SW of Sagres, Portugal",2004-10-10 08:08:58,35.418,-11.465,24.3,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000d23t,4.5,"26 km S of Bni Bouayach, Morocco",2004-08-14 01:55:42,34.866,-3.887,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000d1np,4.2,"12 km SW of Tirhanimîne, Morocco",2004-08-07 02:50:20,35.156,-4.052,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000czxj,4,"21 km ESE of Targuist, Morocco",2004-07-10 18:01:39,34.838,-4.115,34.2,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000czxh,4.4,"13 km SW of Tirhanimîne, Morocco",2004-07-10 17:57:16,35.161,-4.065,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cyc8,4.1,"19 km S of Bni Bouayach, Morocco",2004-06-20 22:47:05,34.936,-3.876,3.9,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cya4,4.6,"196 km SW of Sagres, Portugal",2004-06-20 03:01:08,35.593,-10.262,10,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp000cxyp,4.1,"8 km S of Tirhanimîne, Morocco",2004-06-15 12:00:05,35.157,-3.971,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cxby,4.2,"196 km NNW of El Jadid, Morocco",2004-06-07 15:39:36,34.779,-9.601,10,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cvy0,4.4,"10 km SSW of Tirhanimîne, Morocco",2004-05-23 00:29:45,35.157,-4.015,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cvsj,4,"13 km W of Bni Bouayach, Morocco",2004-05-21 12:58:05,35.083,-3.99,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cujv,4,Strait of Gibraltar,2004-05-09 18:11:48,35.063,-3.902,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000ct8f,4,Strait of Gibraltar,2004-04-24 02:22:30,35.177,-3.949,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000csyw,4,"71 km N of Saidia, Morocco",2004-04-20 05:00:33,35.725,-2.264,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000csn4,4.3,"21 km SW of Tirhanimîne, Morocco",2004-04-16 08:32:56,35.095,-4.123,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000cs8r,4.1,"13 km WSW of Bni Bouayach, Morocco",2004-04-11 15:34:58,35.059,-3.983,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cs27,4,"28 km ESE of Targuist, Morocco",2004-04-09 07:23:55,34.832,-4.037,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000crtr,4.5,"23 km NE of Targuist, Morocco",2004-04-06 01:53:09,35.059,-4.108,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000crdb,4.1,"20 km SW of Tirhanimîne, Morocco",2004-04-01 00:25:35,35.093,-4.099,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cqw6,4.2,"18 km WSW of Bni Bouayach, Morocco",2004-03-25 22:38:39,35.052,-4.03,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cqkn,4.1,"15 km WSW of Bni Bouayach, Morocco",2004-03-22 05:18:03,35.044,-3.988,11.5,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cqkd,4,"26 km SW of Bni Bouayach, Morocco",2004-03-22 02:28:47,34.914,-4.009,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cqeq,4.4,"17 km ENE of Targuist, Morocco",2004-03-20 09:37:26,35.007,-4.148,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cq2c,4,"24 km E of Targuist, Morocco",2004-03-16 02:58:16,34.941,-4.052,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cq1p,4.5,"23 km E of Targuist, Morocco",2004-03-15 22:18:29,34.908,-4.066,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000cq0n,4.4,"22 km NNE of Targuist, Morocco",2004-03-15 12:39:13,35.119,-4.2,11.4,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cps7,4.4,"10 km WSW of Imzouren, Morocco",2004-03-12 17:31:07,35.116,-3.96,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cps6,4.7,"25 km E of Targuist, Morocco",2004-03-12 17:21:51,34.935,-4.041,0,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+usp000cpj6,4,"22 km ENE of Targuist, Morocco",2004-03-10 04:22:18,35.043,-4.103,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cpbz,4.1,"22 km SW of Bni Bouayach, Morocco",2004-03-07 15:38:56,34.95,-4.005,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cpa6,5.1,"18 km WSW of Bni Bouayach, Morocco",2004-03-07 06:37:52,35.036,-4.022,0,earthquake,reviewed,0,400,seismes_usgs_2000_2026.geojson
+usp000cp7m,4,"8 km W of Imzouren, Morocco",2004-03-06 09:11:00,35.133,-3.943,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cp5k,4,"8 km W of Imzouren, Morocco",2004-03-05 15:52:49,35.139,-3.942,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cp3n,4,"6 km S of Tirhanimîne, Morocco",2004-03-04 22:24:29,35.175,-3.952,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cp2p,4.2,"4 km ESE of Al Hoceïma, Morocco",2004-03-04 14:16:30,35.236,-3.891,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cp2a,4.3,"7 km SSW of Tirhanimîne, Morocco",2004-03-04 11:44:14,35.174,-3.993,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000cnyn,4.5,"13 km SW of Tirhanimîne, Morocco",2004-03-03 01:45:22,35.136,-4.042,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000cnxz,4.5,"1 km W of Imzouren, Morocco",2004-03-02 20:36:26,35.148,-3.867,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000cnxh,4.2,"11 km WSW of Bni Bouayach, Morocco",2004-03-02 14:56:18,35.083,-3.962,5.2,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cnt2,4,"8 km S of Tirhanimîne, Morocco",2004-03-01 04:59:25,35.157,-3.954,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cnsv,4,"8 km S of Tirhanimîne, Morocco",2004-03-01 02:18:10,35.156,-3.956,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cnqs,4,"10 km W of Bni Bouayach, Morocco",2004-02-29 10:14:06,35.087,-3.953,6.7,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cnn2,4.2,"18 km WSW of Bni Bouayach, Morocco",2004-02-28 16:29:25,35.023,-4.013,23.8,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cnhh,4,"7 km E of Al Hoceïma, Morocco",2004-02-27 16:53:44,35.247,-3.86,13.3,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cnhg,4.6,"5 km SSE of Tirhanimîne, Morocco",2004-02-27 16:50:42,35.194,-3.927,0,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp000cnem,4.4,"16 km WSW of Imzouren, Morocco",2004-02-27 00:59:01,35.098,-4.02,18.5,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cndp,4,"24 km SSW of Bni Bouayach, Morocco",2004-02-26 21:14:08,34.902,-3.95,22.5,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cncf,5,"20 km W of Tirhanimîne, Morocco",2004-02-26 12:07:04,35.233,-4.182,10.8,earthquake,reviewed,0,385,seismes_usgs_2000_2026.geojson
+usp000cnc1,4.2,"18 km W of Bni Bouayach, Morocco",2004-02-26 09:29:58,35.086,-4.041,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cnbf,4.2,Strait of Gibraltar,2004-02-26 06:08:33,35.252,-4.103,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cn89,4.5,"7 km S of Tirhanimîne, Morocco",2004-02-25 16:33:28,35.17,-3.941,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000cn7h,5.3,"15 km WNW of Tirhanimîne, Morocco",2004-02-25 12:44:57,35.278,-4.113,10.1,earthquake,reviewed,0,432,seismes_usgs_2000_2026.geojson
+usp000cn72,4.4,"11 km SW of Tirhanimîne, Morocco",2004-02-25 10:05:19,35.171,-4.047,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cn6r,4.1,"3 km N of Al Hoceïma, Morocco",2004-02-25 07:34:01,35.285,-3.94,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cn6q,4.1,"2 km SW of Tirhanimîne, Morocco",2004-02-25 07:24:53,35.222,-3.977,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cn6f,4.5,"7 km WSW of Imzouren, Morocco",2004-02-25 05:21:14,35.122,-3.931,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000cn61,4,"12 km WSW of Imzouren, Morocco",2004-02-25 04:11:31,35.108,-3.984,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cn53,4,"6 km SSW of Tirhanimîne, Morocco",2004-02-25 00:13:31,35.178,-3.97,0.9,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cn52,4.1,"13 km SW of Tirhanimîne, Morocco",2004-02-25 00:11:14,35.157,-4.065,5.6,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cn4z,4,"3 km NNE of Imzouren, Morocco",2004-02-24 23:58:47,35.177,-3.836,14.4,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cn44,4.7,"9 km WSW of Imzouren, Morocco",2004-02-24 20:37:02,35.115,-3.952,6,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+usp000cn3v,4.8,"6 km WSW of Bni Bouayach, Morocco",2004-02-24 18:53:02,35.077,-3.905,9.5,earthquake,reviewed,0,354,seismes_usgs_2000_2026.geojson
+usp000cn39,4.3,"22 km WSW of Bni Bouayach, Morocco",2004-02-24 16:42:12,35.055,-4.078,26,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000cn2y,4,"5 km SW of Tirhanimîne, Morocco",2004-02-24 15:42:16,35.201,-3.995,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cn2j,4.1,"12 km W of Imzouren, Morocco",2004-02-24 14:10:58,35.127,-3.983,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cn1s,4.4,"13 km WSW of Tirhanimîne, Morocco",2004-02-24 11:04:44,35.176,-4.083,0,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cn1k,4,"4 km WNW of Imzouren, Morocco",2004-02-24 10:10:22,35.159,-3.9,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cn1c,4.1,"0 km ENE of Tirhanimîne, Morocco",2004-02-24 09:34:32,35.238,-3.948,7,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cn15,4.6,"7 km SSW of Tirhanimîne, Morocco",2004-02-24 09:01:51,35.174,-3.976,0,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp000cn0m,4.4,"8 km SW of Bni Bouayach, Morocco",2004-02-24 07:38:49,35.045,-3.9,26.1,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cn0f,4,"4 km WNW of Tirhanimîne, Morocco",2004-02-24 07:07:59,35.244,-4.002,0,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cn02,4.3,"5 km NE of Al Hoceïma, Morocco",2004-02-24 06:20:19,35.291,-3.894,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000cmyz,4.2,"3 km S of Tirhanimîne, Morocco",2004-02-24 04:55:36,35.201,-3.952,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cmyf,4.1,"6 km NW of Tirhanimîne, Morocco",2004-02-24 04:16:52,35.273,-4.009,11.8,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cmyd,4.1,"8 km WSW of Bni Bouayach, Morocco",2004-02-24 04:13:52,35.082,-3.928,0,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000cmy5,4.3,"13 km SW of Tirhanimîne, Morocco",2004-02-24 03:43:23,35.144,-4.051,0,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000cmy4,4,"33 km NE of Imzouren, Morocco",2004-02-24 03:37:45,35.344,-3.578,23,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp000cmy1,4.4,"5 km SSW of Tirhanimîne, Morocco",2004-02-24 03:27:14,35.194,-3.979,2.3,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cmxz,4.7,"37 km SE of Targuist, Morocco",2004-02-24 03:17:40,34.683,-4.051,16.7,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+usp000cmxv,4.2,"7 km N of Al Hoceïma, Morocco",2004-02-24 03:06:22,35.322,-3.934,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cmxu,4.2,"3 km WNW of Tirhanimîne, Morocco",2004-02-24 02:59:03,35.25,-3.984,0,earthquake,reviewed,0,271,seismes_usgs_2000_2026.geojson
+usp000cmxr,4.7,"9 km WSW of Bni Bouayach, Morocco",2004-02-24 02:48:02,35.084,-3.941,0.5,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+usp000cmxn,4.4,"6 km SSE of Tirhanimîne, Morocco",2004-02-24 02:39:00,35.18,-3.921,10.6,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000cmxm,4.3,"13 km WNW of Tirhanimîne, Morocco",2004-02-24 02:37:56,35.274,-4.098,2.8,earthquake,reviewed,0,284,seismes_usgs_2000_2026.geojson
+usp000cmxg,4.7,"7 km S of Tirhanimîne, Morocco",2004-02-24 02:32:18,35.173,-3.955,0,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+usp000cmxf,4.5,"2 km N of Al Hoceïma, Morocco",2004-02-24 02:31:19,35.277,-3.936,0,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
+usp000cmxe,6.4,"11 km SSW of Tirhanimîne, Morocco",2004-02-24 02:27:46,35.142,-3.997,0,earthquake,reviewed,0,630,seismes_usgs_2000_2026.geojson
+usp000chxk,4.1,"56 km NNE of Taroudant, Morocco",2004-01-15 07:32:29,30.953,-8.688,20,earthquake,reviewed,0,259,seismes_usgs_2000_2026.geojson
+usp000c3mp,5.4,"206 km SW of Sagres, Portugal",2003-07-29 05:31:26,35.694,-10.565,10,earthquake,reviewed,0,449,seismes_usgs_2000_2026.geojson
+usp000bqy4,4.7,"76 km NNE of Al Hoceïma, Morocco",2003-02-18 13:09:36,35.836,-3.487,10,earthquake,reviewed,0,340,seismes_usgs_2000_2026.geojson
+usp000b7md,4.4,"41 km N of Al Hoceïma, Morocco",2002-07-06 17:24:19,35.628,-3.925,10,earthquake,reviewed,0,298,seismes_usgs_2000_2026.geojson
+usp000ahn1,4.6,"17 km SSE of Kenitra, Morocco",2001-06-28 15:21:40,34.114,-6.522,22.7,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp000a0vw,4.6,"37 km NNW of Fès al Bali, Morocco",2000-09-27 03:07:45,34.377,-5.121,10,earthquake,reviewed,0,326,seismes_usgs_2000_2026.geojson
+usp0009qdg,4,"37 km SSE of Beni Mellal, Morocco",2000-03-29 04:03:44,32.023,-6.194,10,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp0009pur,4,"3 km NW of Beni Saf, Algeria",2000-03-18 01:29:10,35.325,-1.403,13.9,earthquake,reviewed,0,246,seismes_usgs_2000_2026.geojson
+usp0009pd7,4.5,"Madeira Islands, Portugal region",2000-03-07 15:16:02,33.59,-12.629,10,earthquake,reviewed,0,312,seismes_usgs_2000_2026.geojson
